@@ -1,5 +1,11 @@
+import HelloWorld from "./components/HelloWorld";
+
 function App() {
-  return <h1>Hello World</h1>;
+  return (
+  <main className="container my-3">
+    <HelloWorld></HelloWorld>
+  </main>
+  )
 }
 
 export default App;
